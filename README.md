@@ -2,7 +2,7 @@
 
 I'm **Aditya**.
 
-🌱 Learning C , Rust & RISC-V
+🌱 Learning C , C++ & RISC-V
 
 ---
 
